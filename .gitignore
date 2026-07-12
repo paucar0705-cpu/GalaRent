@@ -1,0 +1,55 @@
+.env
+.env.*
+!.env.example
+
+# Configuracion local o copias con credenciales
+*.local
+*.local.*
+*.secret
+*.secret.*
+*credencial*
+*credenciales*
+*credential*
+*credentials*
+secrets/
+
+# Editores e IDE
+.vscode/
+.idea/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporales y respaldos locales
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+*.swo
+~$*
+
+# Dependencias o salidas generadas si aparecen localmente
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+.cache/
+tmp/
+temp/
+
+# Archivos comprimidos generados para entrega o respaldo local
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
